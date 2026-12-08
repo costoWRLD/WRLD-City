@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8957062a8f972343b57699acbaa8125, type: 3}
+  m_Name: NewCar
+  m_EditorClassIdentifier: Assembly-CSharp::CarDefinition
+  carId: 0
+  displayName: New Car
+  price: 0
+  prefab: {fileID: 919132149155446097, guid: 3f15dcf1f8807894cb819eaa99bb1ef2, type: 3}
+  bodyType: 7
+  raceEligible: 1
+  premiumSeating: 0
+  baseTier: 0
+  maxTier: 2
+  mass: 1300
+  motorTorque: 1200
+  brakeTorque: 5589
+  handbrakeTorque: 20000
+  topSpeedKmh: 120
+  reverseSpeedKmh: 30
+  maxSteerAngle: 45
+  highSpeedSteerAngle: 20
+  steerResponse: 20
+  forwardGrip: 1.65
+  sidewaysGrip: 1.65
+  suspensionDistance: 0.2
+  spring: 35000
+  damper: 4500
+  downforce: 30
+  engineLoop: {fileID: 8300000, guid: 1503886b46d9b2045a0979bf8897f648, type: 3}
+  idlePitch: 0.5
+  maxPitch: 2
